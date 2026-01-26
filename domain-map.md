@@ -12,7 +12,7 @@
     
 ### 2. Shops Context (CoffeePeek.ShopsService)
 - **Ответственность**: Каталог кофейных шопов, геопозиции, меню.
-- **Ключевые сущности**: CoffeeShop, Menu, Location.
+- **Ключевые сущности**: CoffeeShop, Menu, Location, City.
 
   #### Login (`/api/token` `POST`)
   Все сессии отзываются в базе, и после чего создаётся новая сессия с новым access и refresh token.
