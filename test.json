@@ -1,0 +1,218 @@
+{
+  "data": {
+    "equipments": [
+      {
+        "id": "babc5fc4-0f76-4244-978f-83f5303b51eb",
+        "name": "La Marzocco Linea PB",
+        "brand": "La Marzocco",
+        "model": "Linea PB",
+        "category": 1
+      },
+      {
+        "id": "4262055a-e0f1-4d66-9bde-1f55d5c425b5",
+        "name": "Victoria Arduino Black Eagle",
+        "brand": "Victoria Arduino",
+        "model": "Black Eagle",
+        "category": 1
+      },
+      {
+        "id": "4bf5028d-cbe9-4aee-b913-4d8fe5891c9e",
+        "name": "Synesso MVP Hydra",
+        "brand": "Synesso",
+        "model": "MVP Hydra",
+        "category": 1
+      },
+      {
+        "id": "6fd8d908-2276-469a-888d-60b27b90ad07",
+        "name": "Slayer Espresso",
+        "brand": "Slayer",
+        "model": "Espresso",
+        "category": 1
+      },
+      {
+        "id": "8a5c52a3-c8e8-4e7c-8395-fe8ce20d8d0d",
+        "name": "Modbar Espresso AV",
+        "brand": "Modbar",
+        "model": "Espresso AV",
+        "category": 1
+      },
+      {
+        "id": "5e267874-c82e-4d3f-bc8f-377857eab161",
+        "name": "Mazzer Kony",
+        "brand": "Mazzer",
+        "model": "Kony",
+        "category": 2
+      },
+      {
+        "id": "364ba24c-908c-4141-986b-3aa1e0c2ba22",
+        "name": "Anfim SPII Special Performance",
+        "brand": "Anfim",
+        "model": "SPII",
+        "category": 2
+      },
+      {
+        "id": "d7168cb5-e561-4d02-8c1f-de1f6be25385",
+        "name": "Nuova Simonelli Mythos One",
+        "brand": "Nuova Simonelli",
+        "model": "Mythos One",
+        "category": 2
+      },
+      {
+        "id": "b6fd6834-78cb-42e1-89d2-086a7879cecb",
+        "name": "Fiorenzato F64 Evo",
+        "brand": "Fiorenzato",
+        "model": "F64 Evo",
+        "category": 2
+      },
+      {
+        "id": "df1911ff-249d-4fad-91a4-a92b2e3e5aca",
+        "name": "Mahlkönig EK43",
+        "brand": "Mahlkönig",
+        "model": "EK43",
+        "category": 3
+      },
+      {
+        "id": "3992e80d-5bb7-4269-a131-51223b197530",
+        "name": "Ditting 807 Lab Sweet",
+        "brand": "Ditting",
+        "model": "807 Lab Sweet",
+        "category": 3
+      },
+      {
+        "id": "a45da15e-db7b-4777-8079-87cc507b9d3d",
+        "name": "Chemex Classic 6-cup",
+        "brand": "Chemex",
+        "model": "Classic",
+        "category": 4
+      },
+      {
+        "id": "4146bf5d-541a-4647-aaf5-17489562e985",
+        "name": "Hario V60-02 Glass",
+        "brand": "Hario",
+        "model": "V60",
+        "category": 4
+      },
+      {
+        "id": "71742ea2-2fa0-4aa8-b524-4ee31149478c",
+        "name": "AeroPress Coffee Maker",
+        "brand": "AeroPress",
+        "model": "Original",
+        "category": 4
+      },
+      {
+        "id": "32ab2fec-7100-4637-874a-f48a98241119",
+        "name": "Kalita Wave 185",
+        "brand": "Kalita",
+        "model": "Wave 185",
+        "category": 4
+      },
+      {
+        "id": "d85dd16a-63c4-48ef-8865-3d43f205f549",
+        "name": "Moccamaster KBGT",
+        "brand": "Technivorm",
+        "model": "Moccamaster",
+        "category": 5
+      },
+      {
+        "id": "e787bebc-744c-48a8-8e8f-8abbfd89134c",
+        "name": "Fetco CBS-2131XTS",
+        "brand": "Fetco",
+        "model": "CBS-2131XTS",
+        "category": 5
+      },
+      {
+        "id": "1308210a-d172-49eb-8c60-e5232cc4dd8e",
+        "name": "Curtis G4 Gold Cup",
+        "brand": "Curtis",
+        "model": "G4",
+        "category": 5
+      },
+      {
+        "id": "f3030edf-f927-4bf3-8d21-1875cdb2f76b",
+        "name": "Marco Ecoboiler T10",
+        "brand": "Marco",
+        "model": "Ecoboiler T10",
+        "category": 6
+      },
+      {
+        "id": "4f3b7c19-241f-45e4-b862-c3ce59700bfd",
+        "name": "BWT Bestmax Premium",
+        "brand": "BWT",
+        "model": "Bestmax",
+        "category": 6
+      },
+      {
+        "id": "5f2b9557-ef18-4ed7-99e6-9a36d966efad",
+        "name": "Acaia Lunar 2021",
+        "brand": "Acaia",
+        "model": "Lunar",
+        "category": 7
+      },
+      {
+        "id": "41a8a637-b548-49cc-b364-53d579c15ce6",
+        "name": "Acaia Pearl",
+        "brand": "Acaia",
+        "model": "Pearl",
+        "category": 7
+      },
+      {
+        "id": "64bf003c-5598-4e0d-973b-7107630dbae0",
+        "name": "VST Refractometer",
+        "brand": "VST",
+        "model": "Coffee III",
+        "category": 7
+      },
+      {
+        "id": "5935d4df-4156-43d0-9add-5c2bc8c5a11d",
+        "name": "Felicita Arc",
+        "brand": "Felicita",
+        "model": "Arc",
+        "category": 7
+      },
+      {
+        "id": "8af751bb-aa94-4062-852f-a29ba08056a0",
+        "name": "Toddy Cold Brew System",
+        "brand": "Toddy",
+        "model": "Commercial Model",
+        "category": 8
+      },
+      {
+        "id": "5f9084b2-669b-4c94-a1c4-f702a3682995",
+        "name": "Puqpress Q2",
+        "brand": "Puqpress",
+        "model": "Q2",
+        "category": 9
+      },
+      {
+        "id": "e7c025c9-7fa6-499a-b1b1-e0aff73ab93b",
+        "name": "Tamper Pullman BigStep",
+        "brand": "Pullman",
+        "model": "BigStep",
+        "category": 9
+      },
+      {
+        "id": "55b88eaa-8da1-460b-acda-6edb480c1474",
+        "name": "Pitcher Jibbi Little",
+        "brand": "Jibbi Little",
+        "model": "Space",
+        "category": 9
+      },
+      {
+        "id": "b0f49ce3-c7b4-49f6-a9b5-1a6775e1faaf",
+        "name": "Cafiza Cleaner",
+        "brand": "Urnex",
+        "model": "Cafiza",
+        "category": 9
+      },
+      {
+        "id": "1ee0363c-1d35-421c-b00d-73ec4ee6e087",
+        "name": "Rinza Milk Cleaner",
+        "brand": "Urnex",
+        "model": "Rinza",
+        "category": 9
+      }
+    ]
+  },
+  "isSuccess": true,
+  "message": "Operation successful"
+}
